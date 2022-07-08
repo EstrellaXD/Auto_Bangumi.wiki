@@ -12,10 +12,10 @@
 
 # 如何开始
 
-- **[部署说明 (Official)](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/部署说明.md)**
+- **[部署说明 (Official)](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明)**
 - **[部署说明 (手把手)](https://www.himiku.com/archives/auto-bangumi.html)**
-
-- **[常见问题排错](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/常见错误解决.md)**
+- **[常见问题排错](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ.md)**
+- **[使用说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明.md)**
 
 # 项目说明
 
@@ -81,7 +81,15 @@
 - 更为智能细致的分类预设。
 
 # 声明
+## 致谢
 感谢 [Sean](https://github.com/findix) 提供的大量帮助
+
+## 贡献
+欢迎提供 ISSUE 或者 PR
+
+<a href="https://github.com/EstrellaXD/Auto_Bangumi/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=EstrellaXD/Auto_Bangumi" />
+</a>
 
 # Licence
 [MIT licence](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/LICENSE)
