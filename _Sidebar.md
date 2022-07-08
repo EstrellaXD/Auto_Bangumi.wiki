@@ -1,9 +1,9 @@
 ## [项目说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/home)
 ## [配置说明]()
-### [开始前准备](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明)
+### 开始前准备
 - [Mikan RSS]()
 - [安装 Docker]()
-### [部署 AutoBangumi]()
+### 部署 AutoBangumi
 - [Docker-Compose](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明)
 - [Docker]()
 - [Synology]()
