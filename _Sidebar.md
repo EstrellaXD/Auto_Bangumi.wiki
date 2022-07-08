@@ -1,5 +1,5 @@
-## [项目说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/home)
-## [配置说明]()
+### [项目说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/home)
+### [配置说明]()
 - [开始前准备]()
   - [Mikan RSS]()
   - [安装 Docker]()
@@ -8,9 +8,9 @@
   - [Docker]()
   - [Synology]()
 
-## 使用说明
+### 使用说明
 - [API]()
 - [环境变量]()
 
-## [FAQ]()
+### [FAQ]()
 - [常见问题]()
