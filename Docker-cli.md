@@ -41,3 +41,34 @@ docker run -d \
   estrellaxd/auto_bangumi:latest
 ```
 推荐使用 *[Portainer](https://www.portainer.io)* 等带有 UI 的 Docker 管理器进行进阶部署
+
+
+## 部署结果：
+```other
+2022-06-05 16:38:49 INFO: Add RSS Feed successfully.
+2022-06-05 16:38:50 INFO: Adding Kawaii dake ja Nai Shikimori-san Season 1
+2022-06-05 16:38:50 INFO: Adding Kakkou no Iinazuke Season 1
+2022-06-05 16:38:50 INFO: Adding SPYxFAMILY Season 1
+2022-06-05 16:38:50 INFO: Adding Love Live！虹咲学园 学园偶像同好会 Season 2
+2022-06-05 16:38:50 INFO: Adding CUE! Season 1
+2022-06-05 16:38:50 INFO: Adding Kaguya-sama wa Kokurasetai Season 3
+2022-06-05 16:38:50 INFO: Adding Shokei Shoujo no Virgin Road Season 1
+2022-06-05 16:38:50 INFO: Adding Kakkou no Iikagen Season 1
+2022-06-05 16:38:50 INFO: Adding Summer Time Rendering Season 1
+2022-06-05 16:38:50 INFO: Adding Mahoutsukai Reimeiki Season 1
+2022-06-05 16:38:50 INFO: Adding Paripi Koumei Season 1
+2022-06-05 16:38:50 INFO: Adding Komi-san wa, Komyushou Desu. Season 1
+2022-06-05 16:38:50 INFO: Adding Deaimon Season 1
+2022-06-05 16:38:50 INFO: Adding Tate no Yuusha no Nariagari Season 2
+2022-06-05 16:38:50 INFO: Adding Shijou Saikyou no Daimaou Season 1
+2022-06-05 16:38:50 INFO: Adding Yuusha, Yamemasu Season 1
+2022-06-05 16:38:50 INFO: Adding Tomodachi Game Season 1
+2022-06-05 16:38:50 INFO: Adding Machikado Mazoku: 2-choume Season 1
+2022-06-05 16:38:50 INFO: Start collecting past episodes.
+2022-06-05 16:39:32 INFO: Start adding rules.
+2022-06-05 16:39:32 INFO: Finished.
+2022-06-05 16:39:32 INFO: Waiting for downloading torrents...
+2022-06-05 16:49:32 INFO: Finished checking 185 file's name.
+2022-06-05 16:49:32 INFO: Renamed 0 files.
+2022-06-05 16:49:32 INFO: Finished rename process.
+```

@@ -1,4 +1,4 @@
-## 在 Linux 主机中使用 **Docker Compose** 一键部署
+# 在 Linux 主机中使用 **Docker Compose** 一键部署
 现在提供了一键部署的 **AutoBangumi** 的方法，可以使用 `docker-compose.yml` 文件进行部署。
  
 正常来说安装完 Docker 之后都会自带 `docker-compose`，使用命令：
@@ -6,7 +6,7 @@
 docker-compose -v
 ```
 检查版本即可
-### 部署 **AutoBangumi**
+## 部署 **AutoBangumi**
     
 项目中提供了三种安装方式：
 - 只安装 **AutoBangumi**
@@ -42,3 +42,34 @@ docker-compose -v
     docker-compose up
     ```
 4. 如果想要自定义参数，可以参考文章最开头的说明进行自定义
+
+
+# 部署结果：
+```other
+2022-06-05 16:38:49 INFO: Add RSS Feed successfully.
+2022-06-05 16:38:50 INFO: Adding Kawaii dake ja Nai Shikimori-san Season 1
+2022-06-05 16:38:50 INFO: Adding Kakkou no Iinazuke Season 1
+2022-06-05 16:38:50 INFO: Adding SPYxFAMILY Season 1
+2022-06-05 16:38:50 INFO: Adding Love Live！虹咲学园 学园偶像同好会 Season 2
+2022-06-05 16:38:50 INFO: Adding CUE! Season 1
+2022-06-05 16:38:50 INFO: Adding Kaguya-sama wa Kokurasetai Season 3
+2022-06-05 16:38:50 INFO: Adding Shokei Shoujo no Virgin Road Season 1
+2022-06-05 16:38:50 INFO: Adding Kakkou no Iikagen Season 1
+2022-06-05 16:38:50 INFO: Adding Summer Time Rendering Season 1
+2022-06-05 16:38:50 INFO: Adding Mahoutsukai Reimeiki Season 1
+2022-06-05 16:38:50 INFO: Adding Paripi Koumei Season 1
+2022-06-05 16:38:50 INFO: Adding Komi-san wa, Komyushou Desu. Season 1
+2022-06-05 16:38:50 INFO: Adding Deaimon Season 1
+2022-06-05 16:38:50 INFO: Adding Tate no Yuusha no Nariagari Season 2
+2022-06-05 16:38:50 INFO: Adding Shijou Saikyou no Daimaou Season 1
+2022-06-05 16:38:50 INFO: Adding Yuusha, Yamemasu Season 1
+2022-06-05 16:38:50 INFO: Adding Tomodachi Game Season 1
+2022-06-05 16:38:50 INFO: Adding Machikado Mazoku: 2-choume Season 1
+2022-06-05 16:38:50 INFO: Start collecting past episodes.
+2022-06-05 16:39:32 INFO: Start adding rules.
+2022-06-05 16:39:32 INFO: Finished.
+2022-06-05 16:39:32 INFO: Waiting for downloading torrents...
+2022-06-05 16:49:32 INFO: Finished checking 185 file's name.
+2022-06-05 16:49:32 INFO: Renamed 0 files.
+2022-06-05 16:49:32 INFO: Finished rename process.
+```
