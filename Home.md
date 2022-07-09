@@ -1,21 +1,12 @@
 <p align="center">
     <img src="https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2.png#gh-light-mode-only" width=50%/>
 </p>
-<p align="center">
-    <img title="docker build version" src="https://img.shields.io/docker/v/estrellaxd/auto_bangumi" alt="">
-    <img title="release date" src="https://img.shields.io/github/release-date/estrellaxd/auto_bangumi" alt="">
-    <img title="docker pull" src="https://img.shields.io/docker/pulls/estrellaxd/auto_bangumi" alt="">
-    <img title="python version" src="https://img.shields.io/badge/python-3.10-blue" alt="">
-    <img title="platform arch" src="https://img.shields.io/badge/arch-%20AMD64%20%2F%20ARM64-lightgrey" alt="">
-</p>
-
 
 # 如何开始
 
 - **[部署说明 (Official)](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明)**
-- **[部署说明 (手把手)](https://www.himiku.com/archives/auto-bangumi.html)**
-- **[常见问题排错](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ.md)**
-- **[使用说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明.md)**
+- **[常见问题排错](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ)**
+- **[使用说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明)**
 
 # 项目说明
 
@@ -91,6 +82,6 @@
   <img src="https://contrib.rocks/image?repo=EstrellaXD/Auto_Bangumi" />
 </a>
 
-# Licence
+## Licence
 [MIT licence](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/LICENSE)
 
