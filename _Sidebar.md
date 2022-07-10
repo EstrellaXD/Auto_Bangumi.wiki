@@ -9,7 +9,7 @@ Linux/macOS：
 - [Docker-cli](https://github.com/EstrellaXD/Auto_Bangumi/wiki/Docker-cli)
 
 NAS：
-- [Synology](https://github.com/EstrellaXD/Auto_Bangumi/wiki/synology)
+- [NAS](https://github.com/EstrellaXD/Auto_Bangumi/wiki/NAS)
 ### 直接运行源代码
 - [本地部署](https://github.com/EstrellaXD/Auto_Bangumi/wiki/本地部署)
 
