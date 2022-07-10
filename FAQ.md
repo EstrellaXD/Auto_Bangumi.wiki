@@ -1,4 +1,3 @@
-# FAQ
 ## FAQ
 - `AB_DOWNLOADER_PATH` 到底写什么？
   - 这个参数只要和你 qBittorrent 中的参数保持一致即可。

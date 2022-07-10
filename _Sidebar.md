@@ -15,7 +15,7 @@ NAS：
 
 ## 使用说明
 - [API](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#API)
-- [环境变量](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#环境变量)
+- [环境变量](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#环境变量说明)
 
 ## FAQ
 - [常见问题](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ)
