@@ -1,13 +1,17 @@
 # 使用 Docker-cli 部署
 ## 环境变量
-添加环境变量（注意这里最好手动输入）详细内容请参考 [Docker Compose]() 章节中同样内容
+添加环境变量（注意这里最好手动输入）详细内容请参考 [Docker Compose](https://github) 章节中同样内容
 ```shell
 export \
 DOWNLOAD_PATH=/path/downloads \
 RSS=<RSS_LINK> \
 ```
+## 创建 Volume
+```shell
+docker volume create --name=bangumi-volume
+```
 
-## 部署 AutoBangumi
+## 使用 Docker-cli 部署 AutoBangumi
 复制以下命令运行即可。
 
 ```shell
@@ -15,6 +19,7 @@ docker run -d \
   --name=AutoBangumi \
   -e AB_DOWNLOAD_PATH=$DOWNLOAD_PATH \
   -e AB_RSS=$RSS \
+  -v bangumi-volume:/config \
   --network=host \
   --dns=8.8.8.8 \
   --restart unless-stopped \
@@ -35,6 +40,7 @@ docker run -d \
   -e AB_DOWNLOAD_PATH=/path/downloads \
   -e AB_NOT_CONTAIN=720 \ #optional
   -e AB_RSS=<YOUR_RSS_ADDRESS> \
+  -v bangumi-volume:/config \
   --network=host \
   --dns=8.8.8.8 \
   --restart unless-stopped \
@@ -45,30 +51,28 @@ docker run -d \
 
 ## 部署结果：
 ```other
-2022-06-05 16:38:49 INFO: Add RSS Feed successfully.
-2022-06-05 16:38:50 INFO: Adding Kawaii dake ja Nai Shikimori-san Season 1
-2022-06-05 16:38:50 INFO: Adding Kakkou no Iinazuke Season 1
-2022-06-05 16:38:50 INFO: Adding SPYxFAMILY Season 1
-2022-06-05 16:38:50 INFO: Adding Love Live！虹咲学园 学园偶像同好会 Season 2
-2022-06-05 16:38:50 INFO: Adding CUE! Season 1
-2022-06-05 16:38:50 INFO: Adding Kaguya-sama wa Kokurasetai Season 3
-2022-06-05 16:38:50 INFO: Adding Shokei Shoujo no Virgin Road Season 1
-2022-06-05 16:38:50 INFO: Adding Kakkou no Iikagen Season 1
-2022-06-05 16:38:50 INFO: Adding Summer Time Rendering Season 1
-2022-06-05 16:38:50 INFO: Adding Mahoutsukai Reimeiki Season 1
-2022-06-05 16:38:50 INFO: Adding Paripi Koumei Season 1
-2022-06-05 16:38:50 INFO: Adding Komi-san wa, Komyushou Desu. Season 1
-2022-06-05 16:38:50 INFO: Adding Deaimon Season 1
-2022-06-05 16:38:50 INFO: Adding Tate no Yuusha no Nariagari Season 2
-2022-06-05 16:38:50 INFO: Adding Shijou Saikyou no Daimaou Season 1
-2022-06-05 16:38:50 INFO: Adding Yuusha, Yamemasu Season 1
-2022-06-05 16:38:50 INFO: Adding Tomodachi Game Season 1
-2022-06-05 16:38:50 INFO: Adding Machikado Mazoku: 2-choume Season 1
-2022-06-05 16:38:50 INFO: Start collecting past episodes.
-2022-06-05 16:39:32 INFO: Start adding rules.
-2022-06-05 16:39:32 INFO: Finished.
-2022-06-05 16:39:32 INFO: Waiting for downloading torrents...
-2022-06-05 16:49:32 INFO: Finished checking 185 file's name.
-2022-06-05 16:49:32 INFO: Renamed 0 files.
-2022-06-05 16:49:32 INFO: Finished rename process.
+[2022-07-09 21:55:19,164] INFO:	                _        ____                                    _ 
+[2022-07-09 21:55:19,165] INFO:	     /\        | |      |  _ \                                  (_)
+[2022-07-09 21:55:19,166] INFO:	    /  \  _   _| |_ ___ | |_) | __ _ _ __   __ _ _   _ _ __ ___  _ 
+[2022-07-09 21:55:19,167] INFO:	   / /\ \| | | | __/ _ \|  _ < / _` | '_ \ / _` | | | | '_ ` _ \| |
+[2022-07-09 21:55:19,167] INFO:	  / ____ \ |_| | || (_) | |_) | (_| | | | | (_| | |_| | | | | | | |
+[2022-07-09 21:55:19,168] INFO:	 /_/    \_\__,_|\__\___/|____/ \__,_|_| |_|\__, |\__,_|_| |_| |_|_|
+[2022-07-09 21:55:19,169] INFO:	                                            __/ |                  
+[2022-07-09 21:55:19,169] INFO:	                                           |___/                   
+[2022-07-09 21:55:19,170] INFO:	Version 2.5.8  Author: EstrellaXD Twitter: https://twitter.com/Estrella_Pan
+[2022-07-09 21:55:19,171] INFO:	GitHub: https://github.com/EstrellaXD/Auto_Bangumi/
+[2022-07-09 21:55:19,172] INFO:	Starting AutoBangumi...
+[2022-07-09 21:55:20,717] INFO:	Add RSS Feed successfully.
+[2022-07-09 21:55:21,761] INFO:	Start collecting RSS info.
+[2022-07-09 21:55:23,431] INFO:	Finished
+[2022-07-09 21:55:23,432] INFO:	Running....
+[2022-07-09 22:01:24,534] INFO:	[NC-Raws] 继母的拖油瓶是我的前女友 - 01 (B-Global 1920x1080 HEVC AAC MKV) [0B604F3A].mkv >> 继母的拖油瓶是我的前女友 S01E01.mkv
+[2022-07-09 22:01:24,539] INFO:	Finished checking 131 files' name, renamed 1 files.
+[2022-07-09 23:55:31,843] INFO:	Start collecting RSS info.
+[2022-07-09 23:55:37,269] INFO:	Finished
+[2022-07-09 23:55:37,270] INFO:	Running....
+[2022-07-10 00:13:38,855] INFO:	[NC-Raws] Lycoris Recoil 莉可麗絲 - 02 (Baha 1920x1080 AVC AAC MP4) [1160E633].mp4 >> Lycoris Recoil 莉可麗絲 S01E02.mp4
+[2022-07-10 00:13:38,869] INFO:	Finished checking 131 files' name, renamed 1 files.
+[2022-07-10 00:43:40,777] INFO:	[NC-Raws] Lycoris Recoil 莉可麗絲 - 01 (Baha 1920x1080 AVC AAC MP4) [7E742084].mp4 >> Lycoris Recoil 莉可麗絲 S01E01.mp4
+[2022-07-10 00:43:40,811] INFO:	Finished checking 132 files' name, renamed 1 files.
 ```
