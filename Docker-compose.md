@@ -1,4 +1,4 @@
-# 在 Linux 主机中使用 **Docker Compose** 一键部署
+## 安装 **Docker Compose**
 现在提供了一键部署的 **AutoBangumi** 的方法，可以使用 `docker-compose.yml` 文件进行部署。
  
 正常来说安装完 Docker 之后都会自带 `docker-compose`，使用命令：
@@ -6,6 +6,12 @@
 docker-compose -v
 ```
 检查版本即可
+
+如果没有安装，可以使用以下命令安装：
+```bash
+ $ sudo apt-get update
+ $ sudo apt-get install docker-compose-plugin
+```
 ## 部署 **AutoBangumi**
     
 项目中提供了三种安装方式：
@@ -31,11 +37,11 @@ docker-compose -v
     RSS=<RSS_LINK> \
     QB_PORT=<YOUR_PORT>
     ```
-- `DOWNLOAD_PATH`: 写你的下载文件保存的地方：
-  - 如果已经在 Docker 中部署过 qBittorrent 这里请填写相对路径，比如：`/downloads/Bangumi`
-  - 如果是部署合集，或者直接不在 Docker 安装 qBittorrent 请填写想要下载的绝对路径，比如： `/home/NAS/downloads`
-- `RSS`: 填写你的[蜜柑计划](https://mikanani.me)订阅地址，在最开始已经说明了如何获取。
-- `QB_PORT`: 填写你的已经部署的 qBittorrent 端口号，或者想要自定义的端口号，比如: `8080`
+   - `DOWNLOAD_PATH`: 写你的下载文件保存的地方：
+     - 如果已经在 Docker 中部署过 qBittorrent 这里请填写相对路径，比如：`/downloads/Bangumi`
+     - 如果是部署合集，或者直接不在 Docker 安装 qBittorrent 请填写想要下载的绝对路径，比如： `/home/NAS/downloads`
+   - `RSS`: 填写你的[蜜柑计划](https://mikanani.me)订阅地址，在最开始已经说明了如何获取。
+   - `QB_PORT`: 填写你的已经部署的 qBittorrent 端口号，或者想要自定义的端口号，比如: `8080`
 
 3. **拉起 Docker-Compose**
     ```bash
@@ -44,7 +50,7 @@ docker-compose -v
 4. 如果想要自定义参数，可以参考文章最开头的说明进行自定义
 
 
-# 部署结果：
+## 部署结果：
 ```other
 2022-06-05 16:38:49 INFO: Add RSS Feed successfully.
 2022-06-05 16:38:50 INFO: Adding Kawaii dake ja Nai Shikimori-san Season 1

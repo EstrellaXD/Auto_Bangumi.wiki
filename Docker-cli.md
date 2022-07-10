@@ -1,17 +1,20 @@
-# 使用 Docker-cli 部署
-## 环境变量
+## 使用 Docker-cli 部署
+1. **设置环境变量**
+
 添加环境变量（注意这里最好手动输入）详细内容请参考 [Docker Compose](https://github) 章节中同样内容
 ```shell
 export \
 DOWNLOAD_PATH=/path/downloads \
 RSS=<RSS_LINK> \
 ```
-## 创建 Volume
+2. **生成 Volume**
+
 ```shell
-docker volume create --name=bangumi-volume
+docker volume create --name=ab-config
 ```
 
-## 使用 Docker-cli 部署 AutoBangumi
+3. **使用 Docker-cli 部署 AutoBangumi**
+
 复制以下命令运行即可。
 
 ```shell
