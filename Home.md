@@ -2,12 +2,6 @@
     <img src="https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2.png#gh-light-mode-only" width=50%/>
 </p>
 
-# 如何开始
-
-- **[部署说明 (Official)](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明)**
-- **[常见问题排错](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ)**
-- **[使用说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明)**
-
 # 项目说明
 
 <p align="center">
