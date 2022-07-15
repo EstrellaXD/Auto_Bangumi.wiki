@@ -1,28 +1,27 @@
 ## 群晖部署说明（ QNAP 同理）
 1. 安装 Docker 套件
 
-![docker.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/docker.png)
+![docker.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd8accwj20zc0u0wh4.jpg)
 2. 在 Docker 中搜索 AutoBangumi 并且拉取
 
-![ab.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/auto_bangumi.png)
+![ab.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd8zrv1j20zc0u0dka.jpg)
 3. 配置 AutoBangumi
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/config1.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd8ludwj20wt0u0tam.jpg)
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/config2.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd8fxvyj20zj0u078i.jpg)
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/config3.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd7u8x6j20wm0u0mzy.jpg)
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/finished.png)
 
 4. 如果你还没有安装 qBittorrent
 配置如下：
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/qbconf1.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd7ohctj20zh0u0mzq.jpg)
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/qbconf2.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd7h8bsj20wp0u040n.jpg)
 
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/qbconf3.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd6cgovj20wt0u00uj.jpg)
 
 ## 运行结果
-![conf1.png](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/synology/run.png)
+![conf1.png](https://tva1.sinaimg.cn/large/e6c9d24ely1h47zd65jcbj21bx0u07bf.jpg)
