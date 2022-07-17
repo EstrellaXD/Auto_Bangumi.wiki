@@ -32,6 +32,7 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 2. 检查订阅，和过滤规则。
 3. 在浏览器中访问 resetRule API 地址 `http://localhost:7892/api/v1/resetRule` ，重置规则。
 4. 重启一下 AB 。
+---
 # 重命名相关
 ## 解析错误 `NOT match with XXXXX`
 - AB 暂时不支持解析合集，合集请通过 API 添加。
@@ -45,7 +46,7 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 - AB 只会重命名已经下载的文件。
 ## 如何让 AB 重命名非 AB 添加的番剧
 - 只需要把种子的类别更改为 `Bangumi` 即可。
-
+---
 # API 与网络链接
 ## `DNS/Connect ERROR`
 - 请检查网络连接，如果网络连接正常，请检查 DNS 解析。
