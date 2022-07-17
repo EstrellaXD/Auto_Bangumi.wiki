@@ -1,20 +1,37 @@
-## FAQ
+# FAQ
+## `AB_DOWNLOADER_PATH`
 - `AB_DOWNLOADER_PATH` 到底写什么？
   - 这个参数只要和你 qBittorrent 中的参数保持一致即可。
     - Docker：比如 qB 中是 `/downloads` 那就写 `/downloads/Bangumi`，`Bangumi`可以任意更改。
     - Linux/macOS：如果是 `/home/usr/downloads` 或者 `/User/UserName/Downloads` 只要在最后再加一行 `Bangumi` 就行。
     - Windows：`D:\Media\`, 改为 `D:\Media\Bangumi` 
 
+## 下载很多怎么办？
+- 检查一下蜜柑订阅是否订阅了一部番剧的全部字幕组。请一部番剧只订阅一个组，最好开启高级订阅。
+  - 高级定于在 蜜柑计划 的用户设置中开启
+- 过滤规则设置不到位，默认 `720|\d+-\d+` 这个规则会过滤掉所有合集和 720P 的番剧，如果要添加，请在部署 AB 之前添加完成，后续修改环境变量只会影响到新添加的规则。
+
+## 过滤关键词怎么写？
+- 过滤关键词是正则表达式，只需要把不需要的关键词用 `|` 间隔开即可。
+- 如果出现上面问题的下载过多问题，请直接去 QB 中的 RSS 自动下载规则中调整规则。
+
+## 第一次部署出了问题下了很多不想下的番剧怎么办？
+1. 删除 QB 中多余的自动下载规则，和文件。
+2. 检查订阅，和过滤规则。
+3. 在浏览器中访问 resetRule API 地址 `http://localhost:7892/api/v1/resetRule` ，重置规则。
+4. 重启一下 AB 。
+
+## `Rename failed` 或者重命名失败怎么办？
+- 可能是碰到带有文件夹的合集，目前并不支持这类重命名
+- 检查文件路径，标准存储路径应为 `/title/Season/Episode.mp4` 如果不为标准格式路径会导致命名错误。发生这类错误请排查 qbittorrent 的配置。
+- 非上述问题，请到 issue 反馈。
 
 ## 错误排查
 ### 解析错误 `NOT match with XXXXX`
 - AB 暂时不支持解析合集，合集请通过 API 添加。
 ### 没有自动重命名怎么办：
 - 如果 `Finished checking` 后有文件个数，但是无法重命名请重新部署。
-### `Rename failed`
-- 可能是碰到带有文件夹的合集，目前并不支持这类重命名
-- 检查文件路径，标准存储路径应为 `/title/Season/Episode.mp4` 如果不为标准格式路径会导致命名错误。发生这类错误请排查 qbittorrent 的配置。
-- 非上述问题，请到 issue 反馈。
+
 ### `DNS/Connect ERROR`
 - 请检查网络连接，如果网络连接正常，请检查 DNS 解析。
 - 如果 DNS 解析正常，添加代理。
@@ -26,3 +43,4 @@
   - 设置 >> RSS >> 启用获取 RSS 订阅
   - Options >> RSS >> Enable fetching RSS feeds
   - 检查 qb 配置，看是否有权限新建文件夹
+
