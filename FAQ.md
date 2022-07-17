@@ -1,22 +1,22 @@
-# 下载以及关键词过滤
-## `AB_DOWNLOADER_PATH`
+## 下载以及关键词过滤
+### `AB_DOWNLOADER_PATH`
 - `AB_DOWNLOADER_PATH` 到底写什么？
   - 这个参数只要和你 qBittorrent 中的参数保持一致即可。
     - Docker：比如 qB 中是 `/downloads` 那就写 `/downloads/Bangumi`，`Bangumi`可以任意更改。
     - Linux/macOS：如果是 `/home/usr/downloads` 或者 `/User/UserName/Downloads` 只要在最后再加一行 `Bangumi` 就行。
     - Windows：`D:\Media\`, 改为 `D:\Media\Bangumi` 
-## 没有开始自动下载怎么办：
+### 没有开始自动下载怎么办：
 - 检查 AutoBangumi 的日志，如果日志一切正常，说明是 qBittorrent 的问题，检查：
   - 设置 >> RSS >> 启用 RSS Torrent 自动下载
   - Options >> RSS >> Enable auto downloading of RSS torrents
   - 设置 >> RSS >> 启用获取 RSS 订阅
   - Options >> RSS >> Enable fetching RSS feeds
   - 检查 qb 配置，看是否有权限新建文件夹
-## 下载很多怎么办？
+### 下载很多怎么办？
 - 检查一下蜜柑订阅是否订阅了一部番剧的全部字幕组。请一部番剧只订阅一个组，最好开启高级订阅。
   - 高级定于在 蜜柑计划 的用户设置中开启
 - 正则过滤不到位，请参考下一节拓展正则表达式。
-## 过滤关键词怎么写。
+### 过滤关键词怎么写。
 AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的时候添加，后续如果要拓展规则，请在 qBittorrent 的 RSS 自动下载规则中进一步拓展。
 - 过滤关键词是正则表达式，只需要把不需要的关键词用 `|` 间隔开即可。
 - 默认 `720|\d+-\d+` 这个规则会过滤掉所有合集和 720P 的番剧，如果要添加，请在部署 AB 之前添加完成，后续修改环境变量只会影响到新添加的规则。
@@ -27,40 +27,41 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
   - `[Bb]ilibili`、`[Bb]-Global` 过滤 Bilibili 的番剧
   - `繁`、`CHT` 过滤繁体字幕
 - 如果想要命中关键词，请在 QB 包含中用这种形式添加：`XXXXX+1080P\+` ，其中 `1080P\+` 表示命中 1080P+ 的番剧。
-## 第一次部署出了问题下了很多不想下的番剧怎么办？
+### 第一次部署出了问题下了很多不想下的番剧怎么办？
 1. 删除 QB 中多余的自动下载规则，和文件。
 2. 检查订阅，和过滤规则。
 3. 在浏览器中访问 resetRule API 地址 `http://localhost:7892/api/v1/resetRule` ，重置规则。
 4. 重启一下 AB 。
 ---
-# 重命名相关
-## 解析错误 `NOT match with XXXXX`
+## 重命名相关
+### 解析错误 `NOT match with XXXXX`
 - AB 暂时不支持解析合集，合集请通过 API 添加。
 - 如果非合集，请在 issue 中反馈问题。
-## `Rename failed` 或者重命名失败怎么办？
+### `Rename failed` 或者重命名失败怎么办？
 - 可能是碰到带有文件夹的合集，目前并不支持这类重命名
 - 检查文件路径，标准存储路径应为 `/title/Season/Episode.mp4` 如果不为标准格式路径会导致命名错误。发生这类错误请排查 qbittorrent 的配置。
 - 非上述问题，请到 issue 反馈。
-## 没有自动重命名怎么办？
+### 没有自动重命名怎么办？
 - 如果 `Finished checking` 后有文件个数，但是无法重命名请重新部署。
 - AB 只会重命名已经下载的文件。
-## 如何让 AB 重命名非 AB 添加的番剧
+### 如何让 AB 重命名非 AB 添加的番剧
 - 只需要把种子的类别更改为 `Bangumi` 即可。
 ---
-# API 与网络链接
-## `DNS/Connect ERROR`
+## API 与网络链接
+### `DNS/Connect ERROR`
 - 请检查网络连接，如果网络连接正常，请检查 DNS 解析。
 - 如果 DNS 解析正常，添加代理。
 - 使用 TMDB 请添加代理。
-## API 如何使用
+### API 如何使用
 API 分为 GET 类型和 POST 类型。
 - GET 类型不需要像 AB 传输数据，只需要在浏览器地址栏中访问提供的 API 网址即可调用。也可使用 `curl` 等工具调用。
 - POST 类型需要向 AB 传输 JSON 数据，可以使用 iOS/macOS 中的快捷指令或者其他平台的 `curl` 或者其他 API 工具进行调用。
-## 无法调用 API
+### 无法调用 API
 - 检查一下 Docker 中是否映射容器端口。
 - 检查一下运行命令是否为 `./run.sh` 若为 `python3 app.py` 可能你是从早期版本升级的，请重新部署一下 AB。
-# Docker 相关
-## 如何自动更新
+---
+## Docker 相关
+### 如何自动更新
 可以通过在 Docker 中运行一个 `watchtower` 的守护进程，守护进程会自动更新你的容器。
 
 [watchtower](https://containrrr.dev/watchtower) 官方文档
