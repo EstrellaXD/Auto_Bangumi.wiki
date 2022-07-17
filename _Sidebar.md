@@ -19,6 +19,6 @@ NAS：
 
 ## FAQ
 - [常见问题](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ)
-  - [关键词与过滤](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#过滤关键词怎么写)
+  - [关键词与过滤](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#下载以及关键词过滤)
   - [重命名相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#重命名相关)
   - [API 使用相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#api-与网络链接)
