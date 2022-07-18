@@ -1,5 +1,5 @@
-## 下载以及关键词过滤
-### `AB_DOWNLOADER_PATH`
+## ⬇️ 下载以及关键词过滤
+### 下载路径填写
 - `AB_DOWNLOADER_PATH` 到底写什么？
   - 这个参数只要和你 qBittorrent 中的参数保持一致即可。
     - Docker：比如 qB 中是 `/downloads` 那就写 `/downloads/Bangumi`，`Bangumi`可以任意更改。
@@ -42,13 +42,13 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 - 请检查是否正确设置了 `AB_NOT_CONTAIN` 参数。
 - 请在 QB 的 RSS 自动下载规则中检查，可以看右侧命中的 RSS，调整下载规则，点击 save 之后可以看到是哪个关键词出现错误。
 ---
-## 番剧补全相关
+## 🎬 番剧补全相关
 ### 番剧补全不起作用
 - 请检查是否正确设置了 `AB_EP_COMPLETE` 参数。
 - 旧版本的 AB 不支持修改参数临时启用补全，请清除数据并重新部署。
 - 2.5.15 版本之后的 AB 支持临时启用。
 ---
-## 重命名相关
+## 📁 重命名相关
 ### 解析错误 `NOT match with XXXXX`
 - AB 暂时不支持解析合集，合集请通过 API 添加。
 - 如果非合集，请在 issue 中反馈问题。
@@ -62,7 +62,7 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 ### 如何让 AB 重命名非 AB 添加的番剧
 - 只需要把种子的类别更改为 `Bangumi` 即可。
 ---
-## API 与网络链接
+## 🌍 API 与网络链接
 ### 无法连接到 qBittorrent
 - 检查 AB 中的 `AB_DOWNLOADER_HOST` 参数是否正确。
 - 在不同容器中无法互相访问，可以在 QB 的网络连接的链接中，设定链接 AB。
@@ -79,7 +79,7 @@ API 分为 GET 类型和 POST 类型。
 - 检查一下 Docker 中是否映射容器端口。
 - 检查一下运行命令是否为 `./run.sh` 若为 `python3 app.py` 可能你是从早期版本升级的，请重新部署一下 AB。
 ---
-## Docker 相关
+## 🐬 Docker 相关
 ### 如何自动更新
 可以通过在 Docker 中运行一个 `watchtower` 的守护进程，守护进程会自动更新你的容器。
 
