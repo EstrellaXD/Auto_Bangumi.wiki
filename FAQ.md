@@ -63,6 +63,10 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 - 只需要把种子的类别更改为 `Bangumi` 即可。
 ---
 ## API 与网络链接
+### 无法连接到 qBittorrent
+- 检查 AB 中的 `AB_DOWNLOADER_HOST` 参数是否正确。
+- 在不同容器中无法互相访问，可以在 QB 的网络连接的链接中，设定链接 AB。
+- 可以把 AB 的网络设定为 HOST 模式。
 ### `DNS/Connect ERROR`
 - 请检查网络连接，如果网络连接正常，请检查 DNS 解析。
 - 如果 DNS 解析正常，添加代理。
