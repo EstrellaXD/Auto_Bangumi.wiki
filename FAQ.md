@@ -12,6 +12,10 @@
   - 设置 >> RSS >> 启用获取 RSS 订阅
   - Options >> RSS >> Enable fetching RSS feeds
   - 检查 qb 配置，看是否有权限新建文件夹
+### 下载没有存储在正确的目录中
+- 检查 `AB_DOWNLOADER_PATH` 是否正确。
+- 检查 qBittorrent 的配置，PGID 与 PUID ，看是否有权限新建文件夹。可以尝试手动下载任意种子并且指定目录，如果出现错误或者未新建目录为文件夹权限问题。
+- 检查 qBittorrent 的默认配置，Saving Management 选项请选择手动保存。
 ### 下载很多怎么办？
 - 检查一下蜜柑订阅是否订阅了一部番剧的全部字幕组。请一部番剧只订阅一个组，最好开启高级订阅。
   - 高级定于在 蜜柑计划 的用户设置中开启
@@ -32,6 +36,17 @@ AB 中的 `AB_NOT_CONTAIN` 参数是正则表达式，只会在建立规则的�
 2. 检查订阅，和过滤规则。
 3. 在浏览器中访问 resetRule API 地址 `http://localhost:7892/api/v1/resetRule` ，重置规则。
 4. 重启一下 AB 。
+### AB 中识别的 RSS 条目比订阅的少
+新版本中 AB 的过滤器也会默认过滤所有 RSS 条目，在设置的时候请不要一股脑全部加上过滤。如果想要细分下载，请到 qBittorrent 的 RSS 自动下载规则更改。
+### 过滤关键词不起作用
+- 请检查是否正确设置了 `AB_NOT_CONTAIN` 参数。
+- 请在 QB 的 RSS 自动下载规则中检查，可以看右侧命中的 RSS，调整下载规则，点击 save 之后可以看到是哪个关键词出现错误。
+---
+## 番剧补全相关
+### 番剧补全不起作用
+- 请检查是否正确设置了 `AB_EP_COMPLETE` 参数。
+- 旧版本的 AB 不支持修改参数临时启用补全，请清除数据并重新部署。
+- 2.5.15 版本之后的 AB 支持临时启用。
 ---
 ## 重命名相关
 ### 解析错误 `NOT match with XXXXX`
@@ -65,3 +80,6 @@ API 分为 GET 类型和 POST 类型。
 可以通过在 Docker 中运行一个 `watchtower` 的守护进程，守护进程会自动更新你的容器。
 
 [watchtower](https://containrrr.dev/watchtower) 官方文档
+
+---
+如果有上述没有覆盖的问题，请到 [issue](https://www.github.com/EstrellaXD/Auto_Bangumi/issues) 按照 bug 模板反馈。
