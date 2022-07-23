@@ -1,7 +1,10 @@
-<p align="center">
-    <img src="https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2.png#gh-light-mode-only" width=50%/>
-</p>
+[//]: # (<p align="center">)
 
+[//]: # (    <img src="https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2.png#gh-light-mode-only" width=50%/>)
+
+[//]: # (</p>)
+![LOGO](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2_dark.png#gh-dark-mode-only)
+![LOGO](https://github.com/EstrellaXD/Auto_Bangumi/blob/main/docs/image/auto_bangumi_v2.png#gh-light-mode-only)
 # 项目说明
 
 <p align="center">
