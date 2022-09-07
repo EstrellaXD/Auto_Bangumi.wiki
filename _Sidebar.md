@@ -16,11 +16,12 @@ NAS：
 ## 使用说明
 - [API](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#API)
 - [环境变量](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#环境变量说明)
+- [如何操作不影响 AB 以及 QB 正常运行](https://github.com/EstrellaXD/Auto_Bangumi/wiki/使用说明/#可以更改的地方)
 
 ## FAQ
 - [排错流程](https:////github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ)
 - [常见问题](https://github.com/EstrellaXD/Auto_Bangumi/wiki/常见问题)
-  - [下载相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#下载以及关键词过滤)
-  - [关键词与过滤](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#下载以及关键词过滤)
-  - [重命名相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#重命名相关)
-  - [API 使用相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/FAQ#api-与网络链接)
+  - [下载和过滤相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/常见问题#%EF%B8%8F-下载以及关键词过滤)
+  - [番剧补全](https://github.com/EstrellaXD/Auto_Bangumi/wiki/常见问题#-番剧补全相关)
+  - [重命名相关](https://github.com/EstrellaXD/Auto_Bangumi/wiki/常见问题#-重命名相关)
+  - [API 和网络连接](https://github.com/EstrellaXD/Auto_Bangumi/wiki/常见问题#-api-与网络链接)
