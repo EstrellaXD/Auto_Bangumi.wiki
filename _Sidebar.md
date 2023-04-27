@@ -2,6 +2,10 @@
 - [项目说明](https://github.com/EstrellaXD/Auto_Bangumi/wiki/home)
 ## 配置说明
 -  [开始前准备](https://github.com/EstrellaXD/Auto_Bangumi/wiki/部署说明/#开始前准备)
+
+## 更新日志
+- [更新日志](2.6更新说明)
+
 ## 部署 AutoBangumi
 ### Docker
 Linux/macOS：
