@@ -1,54 +1,63 @@
 ## 使用 Docker-cli 部署
-1. **设置环境变量**
+
+### 设置环境变量
 
 添加环境变量（注意这里最好手动输入）详细内容请参考 [Docker Compose](https://github) 章节中同样内容
+
 ```shell
 export \
 DOWNLOAD_PATH=/path/downloads \
-RSS=<RSS_LINK> \
+RSS=<RSS_LINK>
 ```
-2. **生成 Volume**
+
+### 创建数据和配置文件夹
+
+为了保证 AB 在每次更新之后数据和配置不丢失，推荐使用 Docker volume 进行数据和配置的持久化。
 
 ```shell
-docker volume create --name=ab-config
+# 创建数据文件夹
+mkdir AutoBangumi
+cd AutoBangumi
 ```
 
-3. **使用 Docker-cli 部署 AutoBangumi**
+### 使用 Docker-cli 部署 AutoBangumi
 
 复制以下命令运行即可。
 
 ```shell
 docker run -d \
   --name=AutoBangumi \
-  -e AB_DOWNLOAD_PATH=$DOWNLOAD_PATH \
-  -e AB_RSS=$RSS \
-  -v bangumi-volume:/config \
+  -v $PWD/config:/app/config \
+  -v $PWD/data:/app/data \
+  --network=bridge \
+  --dns=8.8.8.8 \
+  --restart unless-stopped \
+  estrellaxd/auto_bangumi:latest
+```
+
+此时 AB 的 WebUI 会自动运行，但是主程序会处于暂停状态，可以进入 `http://abhost:7892` 进行配置。
+
+当然也可以使用环境变量进行配置，具体内容请参考 [Docker Compose](/Docker-compose) 章节中同样内容
+
+```shell
+docker run -d \
+  --name=AutoBangumi \
+  -e TZ=Asia/Shanghai \ #optional
+  -e AB_DOWNLOADER_HOST=qbittorrent:8080 \ #optional
+  -e AB_DOWNLOADER_USERNAME=admin \ #optional
+  -e AB_DOWNLOADER_PASSWORD=adminadmin \ #optional
+  -e AB_DOWNLOAD_PATH=/path/downloads \
+  -e AB_RSS=<YOUR_RSS_ADDRESS> \
+  -v $PWD/config:/app/config \
+  -v $PWD/data:/app/data \
   --network=host \
   --dns=8.8.8.8 \
   --restart unless-stopped \
   estrellaxd/auto_bangumi:latest
 ```
 
-注意如果你的 qBittorrent 的 WebUI 不是默认端口，还需要按照完成的配置方式进行配置。
-```shell
-docker run -d \
-  --name=AutoBangumi \
-  -e TZ=Asia/Shanghai \ #optional
-  -e AB_INTERVAL_TIME=7200 \ #optional
-  -e AB_DOWNLOADER_HOST=localhost:8080 \ #optional
-  -e AB_DOWNLOADER_USERNAME=admin \ #optional
-  -e AB_DOWNLOADER_PASSWORD=adminadmin \ #optional
-  -e AB_METHOD=pn \ #optional
-  -e AB_GROUP_TAG=True \ #optional
-  -e AB_DOWNLOAD_PATH=/path/downloads \
-  -e AB_NOT_CONTAIN=720 \ #optional
-  -e AB_RSS=<YOUR_RSS_ADDRESS> \
-  -v bangumi-volume:/config \
-  --network=host \
-  --dns=8.8.8.8 \
-  --restart unless-stopped \
-  estrellaxd/auto_bangumi:latest
-```
+此时 AB 会自动把环境变量写入 `config.json` 文件中然后自动运行。
+
 推荐使用 *[Portainer](https://www.portainer.io)* 等带有 UI 的 Docker 管理器进行进阶部署
 
 
@@ -62,7 +71,7 @@ docker run -d \
 [2022-07-09 21:55:19,168] INFO:	 /_/    \_\__,_|\__\___/|____/ \__,_|_| |_|\__, |\__,_|_| |_| |_|_|
 [2022-07-09 21:55:19,169] INFO:	                                            __/ |                  
 [2022-07-09 21:55:19,169] INFO:	                                           |___/                   
-[2022-07-09 21:55:19,170] INFO:	Version 2.5.8  Author: EstrellaXD Twitter: https://twitter.com/Estrella_Pan
+[2022-07-09 21:55:19,170] INFO:	Version 2.6.3  Author: EstrellaXD Twitter: https://twitter.com/Estrella_Pan
 [2022-07-09 21:55:19,171] INFO:	GitHub: https://github.com/EstrellaXD/Auto_Bangumi/
 [2022-07-09 21:55:19,172] INFO:	Starting AutoBangumi...
 [2022-07-09 21:55:20,717] INFO:	Add RSS Feed successfully.
