@@ -13,12 +13,12 @@ Linux/macOS：
 - [Docker-cli](Docker-cli)
 
 NAS：
-- [NAS](/群晖)
+- [NAS](群晖)
 ### 直接运行源代码
 - [本地部署](本地部署)
 
 WSL
-- [WSL](/wsl)
+- [WSL](wsl)
 
 ## 使用说明
 - [API](使用说明/#API)
