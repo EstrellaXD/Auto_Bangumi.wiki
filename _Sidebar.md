@@ -14,11 +14,15 @@ Linux/macOS：
 
 NAS：
 - [NAS](群晖)
+
+WSL:
+
+- [WSL](wsl)
+
 ### 直接运行源代码
 - [本地部署](本地部署)
 
-WSL
-- [WSL](wsl)
+
 
 ## 使用说明
 - [API](使用说明/#API)
