@@ -26,7 +26,6 @@
    python -m pip install -r requirements.txt
    ```
 
-     这时就可以测试一下运行是否正常了，正常的话就 `commit`.
 
 5. 下载 WebUI 并安装：
 
