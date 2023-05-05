@@ -5,14 +5,10 @@
    cd Auto_Bungumi
    ```
 
-2. 修改 `src/main.py` 以允许 `DEV_VERSION` 下仍然可以显示 Web UI：
+2. 修改 `src\main.py` 以允许 `DEV_VERSION` 下仍然可以显示 Web UI：
 
-   ```diff
-   70c70,71
-   < if VERSION != "DEV_VERSION":
-   ---
-   > # if VERSION != "DEV_VERSION":
-   > if True:
+   ```powershell
+   ((Get-Content -path .\src\main.py -Raw) -replace 'if VERSION != "DEV_VERSION":','if True:') | Set-Content -Path .\src\main.py
    ```
 
 3. 创建一个新的分支，以方便后续更新时与远程 `main` 分支合并：
