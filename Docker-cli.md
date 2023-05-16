@@ -29,6 +29,7 @@ docker run -d \
   --name=AutoBangumi \
   -v $PWD/config:/app/config \
   -v $PWD/data:/app/data \
+  -p 7892:7892 \
   --network=bridge \
   --dns=8.8.8.8 \
   --restart unless-stopped \
