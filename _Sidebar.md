@@ -20,7 +20,7 @@ WSL:
 
 ### 直接运行源代码
 - [Windows 本地部署](Windows-本地部署)
-- [Unix 本地部署](Unix-本地部署)
+- [Unix 本地部署](local-run)
 
 ## 使用说明
 
