@@ -41,17 +41,14 @@ cd AutoBangumi
 
 
 ### 定义环境变量
+
+如果你是用上面下载的 AB+QB / AB+QB+Plex 的 Docker-Compose 文件，那么你需要定义以下环境变量：
+
 ```shell
 export \
-DOWNLOAD_PATH=/path/downloads \
-RSS=<RSS_LINK> \
 QB_PORT=<YOUR_PORT>
 ```
 
-- `DOWNLOAD_PATH`: 写你的下载文件保存的地方：
-  - 如果已经在 Docker 中部署过 qBittorrent 这里请填写相对路径，比如：`/downloads/Bangumi`
-  - 如果是部署合集，或者直接不在 Docker 安装 qBittorrent 请填写想要下载的绝对路径，比如： `/home/NAS/downloads`
-- `RSS`: 填写你的[蜜柑计划](https://mikanani.me)订阅地址，在最开始已经说明了如何获取。
 - `QB_PORT`: 填写你的已经部署的 qBittorrent 端口号，或者想要自定义的端口号，比如: `8080`
 
 如果你不想使用环境变量，也可以拉起 Docker-Compose 后在 WebUI 中进行配置。
