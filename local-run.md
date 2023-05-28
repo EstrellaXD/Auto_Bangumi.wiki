@@ -3,7 +3,7 @@
 ## 克隆项目
 
 ```bash
-git clone https://github.com/EstrellaXD/AutoBangumi.git
+git clone https://github.com/EstrellaXD/Auto_Bangumi.git
 ```
 
 ## 安装依赖
