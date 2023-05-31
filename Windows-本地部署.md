@@ -2,7 +2,7 @@
 
    ```powershell
    git clone https://github.com/EstrellaXD/Auto_Bangumi.git
-   cd Auto_Bungumi
+   cd Auto_Bangumi
    ```
 
 2. 修改 `src\main.py` 以允许 `DEV_VERSION` 下仍然可以显示 Web UI：
