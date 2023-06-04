@@ -46,10 +46,12 @@ cd AutoBangumi
 
 ```shell
 export \
-QB_PORT=<YOUR_PORT>
+QB_PORT=<YOUR_PORT> \
+DOWNLOAD_PATH=<YOUR_DOWNLOAD_PATH>
 ```
 
 - `QB_PORT`: 填写你的已经部署的 qBittorrent 端口号，或者想要自定义的端口号，比如: `8080`
+- `DOWNLOAD_PATH`: 填写你的文件下载路径
 
 如果你不想使用环境变量，也可以拉起 Docker-Compose 后在 WebUI 中进行配置。
 
