@@ -58,7 +58,11 @@ DOWNLOAD_PATH=<YOUR_DOWNLOAD_PATH>
 ### 拉起 Docker-Compose
 
 ```bash
+# 如果配置过了上面的环境变量，请使用下面的方式拉起
 docker compose up -d
+
+# 如果没有手动配置上面的环境变量，请使用下面的方式拉起
+QB_PORT=<QB_PORT> DOWNLOAD_PATH=<YOUR_DOWNLOAD_PATH> docker compose up -d
 ```
 
 ## 部署结果：
